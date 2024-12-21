@@ -1,6 +1,6 @@
 [Official Central Inquiry Website (CentralInquiry.com)](https://centralinquiry.com)
 
-node_zero Bluesky Account: [node-zero.xyz](https://bsky.app/profile/node-zero.xyz) follow for it for clues
+node_zero Bluesky Account: [node-zero.xyz](https://bsky.app/profile/node-zero.xyz) 
 
 [node_zero Lamina1 Hub](https://lamina1.com/profile/node_zero)
 
